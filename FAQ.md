@@ -5,7 +5,6 @@
 
 
 
-1. What are the most important functions of ShAPE-DALSP?
 * getDALSPmodel.m
 * CPsimulateDALSP.m
 * plotProliferationAssay.m
