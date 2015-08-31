@@ -1,6 +1,6 @@
 ### Frequently Asked Questions (FAQ)
-1. What are the most important functions of ShAPE-DALSP?
-1. How do you implement a DALSP model?
+* What are the most important functions of ShAPE-DALSP?
+* How do you implement a DALSP model?
 
 
 
